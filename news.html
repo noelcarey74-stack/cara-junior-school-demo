@@ -13,6 +13,83 @@
 />
 
   <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    .christmas-2026-section {
+      background: linear-gradient(160deg, #f3fbf7 0%, #fff8f1 100%);
+      border-top: 1px solid #e1ece7;
+      border-bottom: 1px solid #e1ece7;
+    }
+    .christmas-2026-header {
+      max-width: 860px;
+      margin-bottom: 32px;
+    }
+    .christmas-2026-label {
+      display: inline-block;
+      margin: 0 0 13px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #e0f1e7;
+      color: #15583b;
+      font-size: .85rem;
+      font-weight: 800;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .christmas-2026-header h2 {
+      margin-bottom: 14px;
+      color: #123457;
+    }
+    .christmas-2026-header p:last-child {
+      font-size: 1.08rem;
+      line-height: 1.75;
+    }
+    .christmas-2026-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .christmas-2026-card {
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid #dae7e1;
+      border-radius: 22px;
+      box-shadow: 0 13px 32px rgba(18, 51, 79, .09);
+    }
+    .christmas-2026-media {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 390px;
+      background: #12263d;
+    }
+    .christmas-2026-media video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .christmas-2026-card-content {
+      padding: 20px 24px 24px;
+    }
+    .christmas-2026-card-content h3 {
+      color: #123457;
+      margin: 0 0 8px;
+    }
+    .christmas-2026-card-content p { margin: 0; }
+    .christmas-2026-footer {
+      margin: 28px 0 0;
+      max-width: 850px;
+      line-height: 1.7;
+      font-weight: 650;
+      color: #15583b;
+    }
+    @media (max-width: 760px) {
+      .christmas-2026-grid { grid-template-columns: 1fr; }
+      .christmas-2026-media { height: 330px; }
+      .christmas-2026-card-content { padding: 18px 20px 22px; }
+    }
+  </style>
 </head>
 
 <body>
@@ -88,7 +165,8 @@
 
 
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#latest-news">Latest Updates</a>
+        <a class="btn btn-primary" href="#christmas-2026">Christmas 2026 Videos</a>
+        <a class="btn btn-secondary" href="#latest-news">Latest Updates</a>
         <a class="btn btn-secondary" href="classes.html">View Classes</a>
       </div>
     </div>
@@ -108,6 +186,93 @@
         </p>
       </div>
     </div>
+  </div>
+</section>
+
+
+<section class="section christmas-2026-section" id="christmas-2026" aria-labelledby="christmas-2026-title">
+  <div class="container">
+    <div class="christmas-2026-header">
+      <p class="christmas-2026-label">Christmas 2026</p>
+      <h2 id="christmas-2026-title">Christmas at Cara — moments to treasure</h2>
+      <p>
+        Christmas at Cara Junior School is a special time, full of excitement, kindness
+        and lovely moments shared together. We are delighted to share these four videos
+        capturing some of the festive fun around our school, including a very special
+        visit from Santa. We hope they bring a smile to our families and friends.
+      </p>
+    </div>
+
+    <div class="christmas-2026-grid">
+      <article class="christmas-2026-card">
+        <div class="christmas-2026-media">
+          <video controls playsinline preload="metadata"
+                 poster="media/christmas-2026/cara-christmas-2026-01-poster.jpg"
+                 aria-label="Christmas 2026 video one: Christmas smiles">
+            <source src="media/christmas-2026/cara-christmas-2026-01.mp4" type="video/mp4" />
+            Your browser does not support video playback.
+            <a href="media/christmas-2026/cara-christmas-2026-01.mp4">Open video one</a>.
+          </video>
+        </div>
+        <div class="christmas-2026-card-content">
+          <h3>Christmas smiles</h3>
+          <p>A lovely glimpse of the festive spirit around Cara.</p>
+        </div>
+      </article>
+
+      <article class="christmas-2026-card">
+        <div class="christmas-2026-media">
+          <video controls playsinline preload="metadata"
+                 poster="media/christmas-2026/cara-christmas-2026-02-poster.jpg"
+                 aria-label="Christmas 2026 video two: Festive moments">
+            <source src="media/christmas-2026/cara-christmas-2026-02.mp4" type="video/mp4" />
+            Your browser does not support video playback.
+            <a href="media/christmas-2026/cara-christmas-2026-02.mp4">Open video two</a>.
+          </video>
+        </div>
+        <div class="christmas-2026-card-content">
+          <h3>Festive moments</h3>
+          <p>Sharing more memorable moments from our Christmas celebrations.</p>
+        </div>
+      </article>
+
+      <article class="christmas-2026-card">
+        <div class="christmas-2026-media">
+          <video controls playsinline preload="metadata"
+                 poster="media/christmas-2026/cara-christmas-2026-03-poster.jpg"
+                 aria-label="Christmas 2026 video three: Christmas fun together">
+            <source src="media/christmas-2026/cara-christmas-2026-03.mp4" type="video/mp4" />
+            Your browser does not support video playback.
+            <a href="media/christmas-2026/cara-christmas-2026-03.mp4">Open video three</a>.
+          </video>
+        </div>
+        <div class="christmas-2026-card-content">
+          <h3>Christmas fun together</h3>
+          <p>Celebrating the season and the joy of being together at school.</p>
+        </div>
+      </article>
+
+      <article class="christmas-2026-card">
+        <div class="christmas-2026-media">
+          <video controls playsinline preload="metadata"
+                 poster="media/christmas-2026/cara-christmas-2026-04-poster.jpg"
+                 aria-label="Christmas 2026 video four: A very special visitor">
+            <source src="media/christmas-2026/cara-christmas-2026-04.mp4" type="video/mp4" />
+            Your browser does not support video playback.
+            <a href="media/christmas-2026/cara-christmas-2026-04.mp4">Open video four</a>.
+          </video>
+        </div>
+        <div class="christmas-2026-card-content">
+          <h3>A very special visitor</h3>
+          <p>One of our favourite festive moments — a visit from Santa!</p>
+        </div>
+      </article>
+    </div>
+    <p class="christmas-2026-footer">
+      Thank you to our wonderful pupils, families and staff for the warmth and joy
+      you bring to our school community. Wishing everyone a very happy Christmas
+      and a peaceful New Year!
+    </p>
   </div>
 </section>
 
